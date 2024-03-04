@@ -1,5 +1,7 @@
 # **Research Proposal: Using Biomimicry to Transform an Investmement Memo into a Parallel Permaculture Platform to Disrupt Africa's Neutral Alcohol Supply Chain**
 
+**Authors: trainfarb, hu3agency (nOrm), ourStory, Make Light of It**
+
 ## **Abstract:**
 In our fractal universe, institutions echo systems in nature, but often lag in maturity. This discrepancy hampers progress, as institutional focus on maintenance limits innovation. To address this, we propose a Parallel Permaculture Platform, using biomimicry principles to design open-source ecosystems mirroring healthy eukaryotic cells. Our 4-year research, spanning Biomimicry, Machine Learning, Civil Engineering, and Blockchain, aims to convert an investment memo into an open-source, decentralized ecosystem. Grounded in Rwanda's Vision 2050, our objective is to empower Alcoholic Beverage Manufacturers to shape their industry's future.
 
@@ -28,11 +30,11 @@ In the long term, the significance of this research extends far beyond individua
 A budget of $144,000/year over four years covers management, design, engineering, and building for the P3 Ecosystem.
 
 ## **Timeline:**
-- Month 1: Develop A.2.7 Investor Platform, publish Research Proposal.
-- Month 2: Develop B.0.9 Onboarding Platform, publish 7 research papers.
-- Month 3-8: Develop and publish various platforms and research papers.
+- Month 1: Develop DEG's Investor Platform and publish Research Proposal
+- Month 2: Develop DEG's Onboarding Platform and publish 7 blog posts.
+- Month 3-8: Develop and publish various platforms and 28 monthly blog posts.
 - Month 9: Start Open Source Communications Go-to-Market Strategy.
 - Month 10-12: Develop, publish, and edit research papers. Annual Report.
-- Years 2-4: Continual editing and reporting.
+- Years 2-4: Continual editing and reporting while scaling the go-to-market strategy.
 
 This research aims to foster sustainable, decentralized ecosystems, empowering communities and shaping Africa's future. Through interdisciplinary collaboration and innovative methodologies, we aspire to catalyze positive change that resonates beyond geographical and temporal boundaries.

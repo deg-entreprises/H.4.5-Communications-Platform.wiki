@@ -1,4 +1,4 @@
-# **Research Proposal: Disrupting Africa's Neutral Alcohol Supply Chain Using Biomimicry to Transform an Investment Memo into a Parallel Permaculture Platform (P3) Ecosystem**
+# **Research Proposal: Disrupting Africa's Neutral Alcohol Supply Chain Using Biomimicry to Transform a Meeting into an Open Source Platform Ecosystem**
 
 **Authors: trainfarb, hu3agency (nOrm), ourStory, Make Light of It**
 

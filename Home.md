@@ -9,7 +9,7 @@ Our research draws from the interdisciplinary fields of Platform Design Engineer
 Each aspect of our research corresponds to one of four key platform players: Owner, Producer, Provider, and Consumer. Biomimicry serves as the foundational principle guiding Owner strategies, ensuring that investment decisions align with ecological sustainability and resilience. Machine Learning interventions empower smallholder producers with crucial insights and tools for efficient production and management. Civil Engineering interventions optimize manufacturing processes, reducing resource consumption and environmental impact. Finally, Blockchain technology facilitates transparent and collaborative governance structures, enabling consumers and stakeholders to participate in decision-making processes.
 
 ## **Research Questions:**
-1. How will biomimicry-inspired ecosystems influence global institutions and Rwanda's Vision 2050?
+1. How will biomimicry-inspired parallel permaculture platform (P3) ecosystems influence global institutions and Rwanda's Vision 2050?
 2. Can fractal supply chains, supported by machine learning and permaculture design, uplift African smallholder farmers?
 3. How will open-source owner's representative communities transform African manufacturing?
 4. How can blockchain technology be leveraged with music, memes, and mythologies to enable collaborative urban planning, open source governance, and decentralizing institutions?

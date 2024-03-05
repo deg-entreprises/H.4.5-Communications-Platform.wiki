@@ -1,4 +1,4 @@
-# **Research Proposal: Disrupting Africa's Neutral Alcohol Supply Chain Using Biomimicry to Transform a Meeting into an Open Source Platform Ecosystem**
+# **Research Proposal: Using Biomimicry to Disrupt Africa's Neutral Alcohol Supply Chain: Modeling Eukaryotic Cells to Transform Meetings into an Open Source Platform Ecosystem for DEG Entreprises**
 
 **Authors: trainfarb, hu3agency (nOrm), ourStory, Make Light of It**
 

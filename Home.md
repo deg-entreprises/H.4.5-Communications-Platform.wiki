@@ -1,6 +1,6 @@
 # **Research Proposal: Using Biomimicry to Disrupt Africa's Neutral Alcohol Supply Chain: Modeling Eukaryotic Cells to Transform Meetings into an Open Source Platform Ecosystem for DEG Entreprises**
 
-**Authors: trainfarb, hu3agency (nOrm), ourStory, Make Light of It**
+**Authors: trainfarb, hu3agency/ nOrm, ourStory, Make Light of It**
 
 ## **Abstract:**
 In our fractal universe, institutions echo systems in nature, but often lag in maturity. This discrepancy hampers progress, as institutional focus on maintenance limits innovation. To address this, we propose a Parallel Permaculture Platform, using biomimicry principles to design open-source ecosystems mirroring healthy eukaryotic cells. Our 4-year research, spanning Biomimicry, Machine Learning, Civil Engineering, and Blockchain, aims to convert an investment memo into an open-source, decentralized ecosystem. Grounded in Rwanda's Vision 2050, our objective is to empower Alcoholic Beverage Manufacturers to shape their industry's future.
@@ -27,7 +27,7 @@ In the mid-term, the alignment of our research with Rwanda's Vision 2050 present
 In the long term, the significance of this research extends far beyond individual countries or regions, aiming to catalyze transformative shifts on a global scale. Our open-source approach to platform ecosystem development not only fosters innovation but also cultivates critical capacity-building across diverse fields. By nurturing expertise in Biomimicry, Platform Design Engineering, Regenerative Agriculture, Machine Learning, Civil Engineering, and Blockchain Development, we lay the foundation for sustainable, self-sovereign ecosystems that transcend traditional boundaries. Ultimately, our collective efforts strive to propel humanity towards higher stages of civilization, as envisioned by the Kardeshev Scale, where innovation, sustainability, and equitable development converge to shape a brighter future for all.
 
 ## **Budget:**
-A budget of $144,000/year over four years covers management, design, engineering, and building for the P3 Ecosystem.
+A budget of $144,000/year over four years covers the Platform Manager's oversight of the design, engineering, and building of the Open Source P3 Ecosystem's Go-To-Market Strategy. In Month 5 of this project, the Platform Manager will work with DEG to make accurate projections about the full budget of the project based on the Marketing Strategy that is finalized in Month 5. 
 
 ## **Timeline:**
 - Month 1: Develop DEG's Investor Platform and publish Research Proposal
